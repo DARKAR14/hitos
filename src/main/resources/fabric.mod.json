@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hitos",
+  "version": "${version}",
+  "name": "Hitos (Waypoints)",
+  "description": "Waypoints con iconos de 8x8 y marcas de muerte enlazadas a Gravestones.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.hitos.Hitos"],
+    "client": ["dev.hitos.client.HitosClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "gravestones": "*" }
+}
