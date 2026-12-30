@@ -20,7 +20,7 @@ Con Java 21 instalado y conexión a internet, dentro de esta carpeta:
     gradlew.bat build        (Windows)
     ./gradlew build          (Linux / macOS)
 
-El mod queda en `build/libs/hitos-1.1.0+1.21.1.jar` (no uses el `-sources`).
+El mod queda en `build/libs/hitos-1.2.0+1.21.1.jar` (no uses el `-sources`).
 
 Sin instalar nada: sube la carpeta a un repositorio de GitHub. En la pestaña *Actions*
 se compila solo y el `.jar` se descarga como artefacto `hitos`.
